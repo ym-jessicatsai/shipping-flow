@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f3ed">
+<title>海運航行誌 — 業務流程全覽</title>
+<style>
+:root{--ink:#163c45;--muted:#60787b;--paper:#f5f3ed;--orange:#db512c;--sea:#d8ece6;--line:#d5dcd5;--white:#fffef9}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;font-size:15px;line-height:1.6}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:5px}button:disabled{opacity:.35;cursor:not-allowed}button{border:0}svg{display:block}header{max-width:1480px;margin:auto;padding:25px 48px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}.brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:800;letter-spacing:2px}.brand-icon{background:var(--ink);color:var(--paper);border-radius:50%;width:38px;height:38px;display:grid;place-items:center}.brand small{font-size:10px;display:block;letter-spacing:3px;font-weight:500;line-height:1.2}nav{display:flex;gap:32px;align-items:center;font-size:13px;font-weight:700}.nav-button{background:none;padding:0}.nav-label{font-size:10px;border:1px solid var(--ink);border-radius:20px;padding:4px 11px;letter-spacing:1px}.hero{max-width:1480px;margin:auto;padding:48px 48px 30px;display:flex;justify-content:space-between;align-items:end;gap:30px}.eyebrow{font-size:11px;letter-spacing:3px;font-weight:800;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:20px;height:2px;background:var(--orange)}h1{font-size:clamp(34px,4.2vw,60px);line-height:1.25;letter-spacing:-1px;margin:15px 0 16px;font-weight:800}h1 em{font-style:normal;color:var(--orange)}.hero p{color:var(--muted);max-width:490px;margin:0;font-size:14px}.hero-side{display:flex;align-items:center;gap:18px;padding-bottom:5px}.round-arrow{height:48px;width:48px;border-radius:50%;border:1px solid var(--ink);display:grid;place-items:center;font-size:24px}.hero-side p{font-size:12px;line-height:1.7}.hero-side strong{color:var(--ink);display:block}.workspace{max-width:1480px;margin:auto;padding:0 48px}.map-layout{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(330px,1fr);border:1px solid #c8d8d1;border-radius:16px;overflow:hidden;background:var(--white)}.map-pane{background:var(--sea);position:relative;min-width:0;display:flex;flex-direction:column}.map-toolbar{position:absolute;inset:23px 24px auto;display:flex;justify-content:space-between;align-items:center;z-index:1;pointer-events:none;gap:10px}.map-toolbar>*{pointer-events:auto}.map-caption{font-size:10px;font-weight:800;letter-spacing:2px;line-height:1.8}.map-caption span{display:block;letter-spacing:1px;font-weight:400}.view-toggle{display:flex;background:#fffef9cc;border:1px solid #abc8bd;padding:3px;border-radius:30px}.view-toggle button{padding:5px 13px;border-radius:20px;background:none;font-size:11px}.view-toggle button[aria-pressed=true]{background:var(--ink);color:white}.map-art{width:100%;height:auto;min-height:450px;flex:1}.map-art text{font-family:inherit}.map-node{cursor:pointer;outline:none}.map-node .pin{fill:var(--white);stroke:var(--ink);stroke-width:1.5;transition:fill .2s,transform .2s}.map-node text{fill:var(--ink);font-size:13px;font-weight:800;pointer-events:none}.map-node[aria-pressed=true] .pin{fill:var(--orange);stroke:var(--white);stroke-width:3}.map-node[aria-pressed=true] text{fill:white}.map-node:focus-visible .pin{stroke:var(--orange);stroke-width:5}.map-node:hover .pin{stroke:var(--orange);stroke-width:3}.location-label{font-size:11px;fill:#3d6c6d;letter-spacing:1px}.map-bottom{position:absolute;bottom:20px;left:24px;right:24px;display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#4d7774;gap:12px}.map-key{display:flex;gap:12px}.map-key span:before{content:"";display:inline-block;width:6px;height:6px;background:var(--orange);border-radius:50%;margin-right:5px}.map-key span+span:before{background:#527d7c}.compass{position:absolute;right:25px;bottom:65px;font-size:10px;text-align:center;line-height:1.2}.compass b{display:block;font-size:25px;font-weight:400}.detail{padding:29px 30px 23px;display:flex;flex-direction:column;min-height:500px}.stage-kicker{display:flex;justify-content:space-between;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700}.stage-kicker span:last-child{color:var(--orange)}.detail h2{font-size:27px;line-height:1.3;margin:18px 0 8px;letter-spacing:-.5px}.stage-english{color:var(--muted);font-size:10px;letter-spacing:1.5px;margin:0 0 18px}.role{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.role span{border:1px solid #d5dfd4;border-radius:4px;background:#edf1e8;padding:3px 8px;font-size:10px}.description{font-size:13px;margin:0 0 17px;line-height:1.8}.detail-label{font-size:10px;letter-spacing:1px;margin:0 0 8px;font-weight:800;display:flex;align-items:center;gap:7px}.detail-label:before{content:"";background:var(--orange);width:5px;height:5px}.checklist{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:7px}.checklist li{position:relative;padding-left:17px;font-size:12px;line-height:1.65}.checklist li:before{content:"✓";position:absolute;left:0;color:#3e7d6a;font-weight:800}.document{padding:12px;background:#f3f2eb;border-radius:6px;margin:0 0 18px;font-size:11px;line-height:1.7}.document strong{font-size:10px;display:block;margin-bottom:3px;letter-spacing:1px}.detail-nav{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;margin-top:auto}.detail-nav button{background:none;font-size:12px;padding:5px 0}.detail-nav .next{color:var(--orange);font-weight:800}.detail-nav span{font-size:10px;color:var(--muted);letter-spacing:2px}.timeline-wrap{padding:22px 0 0}.timeline-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:15px}.timeline-heading p{font-size:11px;margin:0;color:var(--muted)}.tour{background:none;border-bottom:1px solid var(--ink);padding:3px 0;font-size:11px}.timeline{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}.step-button{border-top:2px solid #d2dbd4;background:none;text-align:left;padding:13px 5px 10px 0;line-height:1.5;position:relative}.step-button .num{font-size:10px;color:var(--muted);display:block;margin-bottom:7px;letter-spacing:1px}.step-button .name{font-size:11px;display:block;white-space:nowrap}.step-button[aria-pressed=true]{border-color:var(--orange)}.step-button[aria-pressed=true] .num,.step-button[aria-pressed=true] .name{color:var(--orange);font-weight:800}.stage-list{padding:95px 25px 65px;display:grid;grid-template-columns:1fr 1fr;gap:9px;min-height:500px}.stage-list[hidden],.map-art[hidden],[hidden]{display:none!important}.stage-list button{border:1px solid #aac5ba;border-radius:6px;background:#f5f8ee;text-align:left;padding:11px;display:flex;gap:10px;align-items:center;font-size:12px}.stage-list button[aria-pressed=true]{border-color:var(--orange);background:#fff5e8;color:var(--orange)}.stage-list b{font-size:10px;opacity:.65}.overview{max-width:1480px;margin:60px auto 0;padding:38px 48px 50px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2fr;gap:70px}.overview h2{font-size:25px;margin:10px 0}.overview>div>p{font-size:12px;color:var(--muted);max-width:280px}.phase-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.phase{padding-top:8px}.phase .phase-number{font-family:Georgia,serif;font-size:34px;color:#a6bcb2;font-style:italic}.phase h3{font-size:14px;margin:8px 0}.phase p{font-size:12px;color:var(--muted);margin:0}.phase small{font-size:9px;letter-spacing:1.5px;color:var(--orange);display:block;margin-top:16px}footer{max-width:1384px;margin:auto;border-top:1px solid var(--line);padding:22px 0 30px;display:flex;justify-content:space-between;gap:25px;color:var(--muted);font-size:10px}footer p{margin:0;max-width:820px}dialog{border:1px solid var(--line);border-radius:14px;padding:30px;background:var(--white);color:var(--ink);width:min(600px,calc(100% - 32px));max-height:85vh;overflow:auto}dialog::backdrop{background:#163c4580;backdrop-filter:blur(4px)}.dialog-head{display:flex;justify-content:space-between;align-items:center}.dialog-head h2{font-size:23px;margin:0}.close{background:var(--paper);border-radius:50%;height:34px;width:34px;font-size:20px}dl{font-size:13px}dt{font-weight:800;margin-top:18px}dd{margin:4px 0;color:var(--muted);line-height:1.8}.dialog-note{font-size:11px;padding:13px;background:#f3f2eb}body:has(dialog[open]){overflow:hidden}.wave{animation:drift 6s ease-in-out infinite alternate}.wave:nth-child(2){animation-delay:-3s}@keyframes drift{to{transform:translateX(6px)}}@media(min-width:1500px){.hero{padding-top:60px;padding-bottom:40px}.map-art{min-height:510px}.detail{padding:35px}}@media(max-width:1100px){header{padding:22px 28px}.hero{padding:35px 28px 25px}.workspace{padding:0 28px}.map-layout{grid-template-columns:minmax(0,1.5fr) minmax(310px,1fr)}.detail{padding:23px}.map-toolbar{inset:20px 17px auto}.map-caption{letter-spacing:1px}.map-art{min-height:510px}.timeline{overflow-x:auto;grid-template-columns:repeat(10,minmax(88px,1fr));padding-bottom:10px}.overview{padding:30px 28px;gap:30px}footer{margin:0 28px}.hero-side{display:none}.stage-list{grid-template-columns:1fr}.stage-list button{padding:5px 10px}}@media(max-width:760px){header{padding:18px 20px}.brand{font-size:17px;letter-spacing:1px}.brand small{font-size:8px}.brand-icon{width:34px;height:34px}nav{gap:15px;font-size:11px}.nav-label{display:none}.hero{padding:30px 20px 24px}h1{font-size:37px}.hero p{font-size:12px}.eyebrow{font-size:9px;letter-spacing:2px}.workspace{padding:0 16px}.map-layout{grid-template-columns:1fr}.map-art{min-height:0;aspect-ratio:800/540;padding-top:25px}.map-pane{min-height:300px}.map-toolbar{inset:15px 16px auto}.map-caption{font-size:8px;line-height:1.6}.view-toggle button{font-size:10px;padding:4px 10px}.map-bottom{bottom:12px;left:16px;right:16px;font-size:8px}.compass{bottom:43px;right:17px}.compass b{font-size:20px}.detail{min-height:0;padding:24px}.detail h2{font-size:25px;margin-top:12px}.description{font-size:13px}.stage-list{grid-template-columns:1fr 1fr;min-height:320px;padding:70px 16px 50px;gap:7px}.stage-list button{font-size:10px;padding:6px;gap:6px}.timeline-wrap{padding-top:17px}.timeline-heading p{font-size:10px}.tour{font-size:10px}.overview{margin-top:30px;padding:28px 20px;grid-template-columns:1fr;gap:10px}.overview>div>p{max-width:none}.phase-grid{gap:16px}.phase h3{font-size:12px}.phase p{font-size:11px}.phase small{font-size:8px}footer{margin:0 20px;display:block;font-size:9px}footer p+p{margin-top:10px}.map-key{gap:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+.business{max-width:1480px;margin:50px auto 0;padding:0 48px}.business-intro{display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:end;margin-bottom:25px}.business h2{font-size:30px;line-height:1.35;margin:10px 0}.business-intro p,.directory-note{font-size:13px;color:var(--muted);margin:0}.cycle{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0 30px}.cycle span{border:1px solid #c8d8d1;background:var(--white);padding:10px 16px;border-radius:30px;font-size:12px;font-weight:700}.cycle i{font-style:normal;color:var(--orange)}.domain-nav{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:22px 0 26px}.domain-nav a{background:#e5eee5;border:1px solid #c8d8d1;padding:13px;border-radius:7px;font-size:12px;font-weight:700}.domain-nav a:hover{background:#d8ece6}.domain-nav small{display:block;color:var(--orange);letter-spacing:1px;margin-bottom:4px}.directory{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.domain{border:1px solid var(--line);border-radius:12px;background:var(--white);padding:23px;scroll-margin-top:20px}.domain.wide{grid-column:1/-1}.domain-head{display:flex;gap:15px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:10px}.domain-head>span{font:italic 30px Georgia,serif;color:#a6bcb2}.domain h3{margin:0;font-size:21px}.domain-head small{color:var(--orange);letter-spacing:1px;font-size:9px;margin-left:auto}.domain>p{color:var(--muted);font-size:12px}.domain details{border-bottom:1px solid #e6ebe4}.domain details:last-child{border-bottom:0}.domain summary{cursor:pointer;list-style:none;padding:13px 28px 13px 0;font-weight:700;font-size:13px;position:relative}.domain summary::-webkit-details-marker{display:none}.domain summary:after{content:"＋";position:absolute;right:2px;color:var(--orange)}.domain details[open] summary:after{content:"−"}.domain summary:focus-visible{outline:2px solid var(--orange);outline-offset:2px}.item-number{font-size:10px;color:var(--orange);letter-spacing:.5px;margin-right:8px}.domain details ul{margin:0 0 15px;padding-left:22px;font-size:12px;line-height:1.9;color:#3e5e61}.domain details li+li{margin-top:3px}.domain details ul ul{margin:2px 0 4px;padding-left:18px}.service-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:30px}.section-link{font-size:11px;color:var(--orange);font-weight:700;text-decoration:underline;text-underline-offset:3px}.map-note{font-size:11px;color:var(--muted);margin:0 0 13px}.overview{margin-top:55px}.map-node text{font-size:9px}.map-node .pin{stroke-width:1.3}.map-node[aria-pressed=true] .pin{stroke-width:2}.map-location{fill:#4d7774;font-size:9px;font-weight:700;letter-spacing:1px}.area-map-label{fill:#386865;font-size:9px;font-weight:700;letter-spacing:.6px}.stage-location{font-size:11px;color:var(--orange);font-weight:700;letter-spacing:.4px;margin:-10px 0 14px}.step-button .name{white-space:normal}.detail .checklist>li+li{margin-top:7px}.detail .checklist ul{list-style:none;padding:4px 0 0 12px;margin:5px 0 0 0;border-left:1px solid var(--line)}.detail .checklist ul li{font-size:11px}.detail .checklist ul li:before{content:"–";color:var(--muted)}@media(max-width:1100px){.business{padding:0 28px}.domain-nav{grid-template-columns:repeat(3,1fr)}}@media(max-width:760px){header{flex-wrap:wrap}nav{flex-wrap:wrap}.business{padding:0 16px;margin-top:35px}.business-intro{display:block}.business h2{font-size:25px}.cycle{gap:5px}.cycle span{font-size:10px;padding:8px}.domain-nav{grid-template-columns:repeat(2,1fr)}.directory,.service-grid{grid-template-columns:1fr}.domain.wide{grid-column:auto}.domain{padding:19px}.domain h3{font-size:18px}.domain-head small{font-size:8px}.timeline{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.step-button{padding:8px 4px 7px 0}.step-button .num,.step-button .name{font-size:9px}.stage-location{font-size:10px}.desktop-break{display:none}}.timeline{grid-template-columns:repeat(7,minmax(0,1fr));overflow:visible}
+.audio-toggle{border:1px solid var(--ink);border-radius:20px;padding:4px 12px;font-size:11px;font-weight:700;letter-spacing:1px;background:none}
+.audio-toggle[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#" aria-label="海運航行誌首頁"><span class="brand-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 30 30"><path d="M5 18h20l-4 6H10zM9 10h5v7H9zm7 3h5v4h-5z" fill="currentColor"/><path d="M5 26q3-3 6 0t6 0t6 0M15 5v5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span><span>海運航行誌<small>THE OCEAN FLOW</small></span></a>
+  <nav aria-label="主要導覽"><a href="#directory">業務全覽</a><a href="#journey">貨櫃旅程</a><button class="audio-toggle" id="audio-toggle" aria-pressed="false" aria-label="開啟或關閉語音解說與背景音樂">🔈 語音・音樂 OFF</button><button class="nav-button" id="glossary-open">航運小辭典 ↗</button><span class="nav-label">INTERACTIVE GUIDE</span></nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="page-title">
+    <div><div class="eyebrow">THE SHIPPING BUSINESS, CONNECTED</div><h1 id="page-title">從航線規劃，<br>到<em>每一程的抵達。</em></h1><p>從產品、銷售到服務與財務結算，認識海運業務如何運轉；也看見貨櫃管理與物流服務如何支援每一個環節。</p></div>
+    <a class="hero-side" href="#directory"><p><strong>從全貌到每一個細節。</strong>六大面向，探索海運業務流程</p><span class="round-arrow" aria-hidden="true">↘</span></a>
+  </section>
+  <section class="business" aria-labelledby="model-title">
+    <div class="business-intro"><div><div class="eyebrow">THE BUSINESS MODEL</div><h2 id="model-title">從產品開始，<br>讓服務形成循環。</h2></div><p>海運是服務業：規劃航線形成產品，透過銷售取得客戶，提供運輸服務後產生收入與成本。貨櫃管理和 Logistics 則橫跨整個流程，支援營運。</p></div>
+    <div class="cycle" aria-label="產品、銷售、提供服務、獲得收入與支付成本的核心循環"><span>01 產品</span><i>→</i><span>02 銷售</span><i>→</i><span>03 提供服務</span><i>→</i><span>04 獲得收入 / 支付成本</span><i>↻</i></div>
+    <div class="domain-nav" aria-label="業務流程章節"><a href="#product"><small>01 / PRODUCT</small>產品</a><a href="#sales"><small>02 / SALES</small>銷售</a><a href="#service"><small>03 / SERVICE</small>提供服務</a><a href="#finance"><small>04 / FINANCE</small>財務結算</a><a href="#equipment"><small>05 / EQUIPMENT</small>貨櫃管理</a><a href="#logistics"><small>06 / LOGISTICS</small>Logistics 管理</a></div>
+  </section>
+  <section class="workspace" id="journey" aria-label="互動海運流程">
+    <p class="map-note">互動地圖與旅程時間軸列出所有服務作業；選取站點可查看所有步驟。海運作業會依貨種、合約及航線分支或並行，示意位置不代表實際地理比例。</p>
+    <div class="map-layout">
+      <div class="map-pane">
+        <div class="map-toolbar"><div class="map-caption">THE JOURNEY MAP<span>點選站點，展開一段旅程</span></div><div class="view-toggle" aria-label="切換流程檢視"><button id="map-view" aria-pressed="true" aria-controls="journey-map">地圖</button><button id="list-view" aria-pressed="false" aria-controls="stage-list">清單</button></div></div>
+        <svg id="journey-map" class="map-art" viewBox="0 0 800 540" role="group" aria-label="依起運港、內陸櫃場、船舶、中轉港及目的港作業位置排列的流程示意圖">
+          <defs>
+            <pattern id="water" width="70" height="60" patternUnits="userSpaceOnUse"><path d="M10 30q5 4 10 0t10 0" fill="none" stroke="#b2d6cb" stroke-width="1" opacity=".55"/></pattern>
+            <pattern id="container-lines" width="7" height="30" patternUnits="userSpaceOnUse"><path d="M3 0v30" stroke="#163c45" stroke-width="1" opacity=".2"/></pattern>
+            <g id="tree"><path d="M0 0v-14" stroke="#527261" stroke-width="3"/><ellipse cy="-23" rx="9" ry="15" fill="#709e7c"/><path d="M0-29v18" stroke="#527261" stroke-width="1"/></g>
+            <g id="box"><path d="M0 0l44 0 0 25H0z" fill="currentColor"/><path d="M0 0h44v25H0z" fill="url(#container-lines)"/><path d="M0 0l9-5h44l-9 5z" fill="currentColor" opacity=".65"/><path d="M44 0l9-5v25l-9 5z" fill="#224a46" opacity=".55"/></g>
+            <g id="ship"><path d="M-58 5H58L43 28h-80z" fill="#274b52"/><path d="M-37 28h80l-5 5h-68z" fill="#dc6a43"/><path d="M-39-10h18V5h-18z" fill="#fffdf0"/><path d="M-35-18h9v8h-9z" fill="#fffdf0"/><path d="M-36-5h4m4 0h4" stroke="#417b80" stroke-width="3"/><path d="M-31-18v-14" stroke="#274b52" stroke-width="2"/><use href="#box" x="-14" y="-13" color="#e5934e" transform="scale(.6)"/><use href="#box" x="33" y="-13" color="#df6842" transform="scale(.6)"/><use href="#box" x="-14" y="-41" color="#6e9a87" transform="scale(.6)"/></g>
+            <g id="warehouse"><path d="M0 0l61-24 64 25-63 25z" fill="#e2bb79"/><path d="M0 0v52l62 28V26z" fill="#f3d9a5"/><path d="M62 26l63-25v51L62 80z" fill="#cfad78"/><path d="M12 17v28l15 7V24zm25 11v28l15 7V35z" fill="#6c9590"/><path d="M76 32v36l34-14V18z" fill="#496d69"/><path d="M61-24v50" stroke="#c69d63" stroke-width="2"/></g>
+            <g id="crane"><path d="M0 60V-45H13V60M0-45l66 10v8L0-35M0-35l52-47M13-43l39-39M52-82v55M66-27v56" fill="none" stroke="#c7613d" stroke-width="5"/><path d="M-10 60h34M56 31h20" stroke="#274b52" stroke-width="4"/><path d="M0-12h13M0 14h13M0 38h13" stroke="#c7613d" stroke-width="3"/></g>
+          </defs>
+          <rect width="800" height="540" fill="#d8ece6"/><rect width="800" height="540" fill="url(#water)"/>
+          <path d="M-20 78L178 60l103 63 58 112-66 90-103 41L-20 302Z" fill="#acc6ad"/>
+          <path d="M-20 68L174 50l103 63 58 112-68 89-99 40L-20 290Z" fill="#edecd7" stroke="#9ebba7" stroke-width="1.5"/>
+          <path d="M-10 168l154-30 100 48 34 74-70 51" fill="none" stroke="#c8cdbb" stroke-width="25"/>
+          <path d="M-10 168l154-30 100 48 34 74-70 51" fill="none" stroke="#fff9df" stroke-width="1.5" stroke-dasharray="9 7"/>
+          <path d="M517 320l98-61 106 21 93 71v167H585l-84-93z" fill="#a8c4ac"/>
+          <path d="M514 309l99-61 109 22 92 69v167H586l-87-93z" fill="#edecd7" stroke="#9ebba7" stroke-width="1.5"/>
+          <path d="M583 500l-31-89 66-80 169 62" fill="none" stroke="#c8cdbb" stroke-width="24"/>
+          <path d="M583 500l-31-89 66-80 169 62" fill="none" stroke="#fff9df" stroke-width="1.5" stroke-dasharray="9 7"/>
+          <path d="M323 225l-35 45 13 12 35-45zM506 341l-18 17 58 67 19-16z" fill="#b9c9b8"/>
+          <path d="M311 236l-22 30M510 353l38 43" stroke="#fff9e0" stroke-width="2" stroke-dasharray="5 6"/>
+          <use href="#warehouse" transform="translate(49 110) scale(.73)"/>
+          <use href="#warehouse" transform="translate(663 352) scale(.68)"/>
+          <g transform="translate(189 192)"><use href="#box" color="#dc6846"/><use href="#box" x="0" y="31" color="#71968a"/><use href="#box" x="-49" y="13" color="#dcaa5d"/><use href="#box" x="0" y="-28" color="#e3ac60"/></g>
+          <g transform="translate(583 316) scale(.8)"><use href="#box" color="#70978c"/><use href="#box" x="0" y="31" color="#dba054"/><use href="#box" x="52" y="13" color="#dc6846"/></g>
+          <use href="#crane" transform="translate(285 230) scale(.77)"/>
+          <use href="#crane" transform="translate(555 357) scale(-.7 .7)"/>
+          <g fill="#e5c181" stroke="#c7a361" stroke-width="1"><path d="M160 71v37l27 13V84z"/><path d="M187 84v37l23-12V73z" fill="#ceb784"/><path d="M160 71l23-11 27 13-23 11z" fill="#f9dda5"/><path d="M171 80v8m0 8v8m23-12v8" stroke="#678e84" stroke-width="4"/></g>
+          <g transform="translate(113 238)"><path d="M0 0h36v20H0z" fill="#e6a14e"/><path d="M36 6h16l8 9v5H36z" fill="#fffaf0"/><path d="M41 8h9l5 7H41z" fill="#6c9e98"/><circle cx="10" cy="22" r="5" fill="#274b52"/><circle cx="46" cy="22" r="5" fill="#274b52"/><path d="M6 3v13m8-13v13m8-13v13m8-13v13" stroke="#bf803c"/></g>
+          <g transform="translate(627 436) scale(.8)"><path d="M0 0h36v20H0z" fill="#dc6846"/><path d="M36 6h16l8 9v5H36z" fill="#fffaf0"/><path d="M41 8h9l5 7H41z" fill="#6c9e98"/><circle cx="10" cy="22" r="5" fill="#274b52"/><circle cx="46" cy="22" r="5" fill="#274b52"/></g>
+          <g><use href="#tree" x="34" y="238"/><use href="#tree" x="56" y="255"/><use href="#tree" x="223" y="125"/><use href="#tree" x="240" y="139"/><use href="#tree" x="731" y="455"/><use href="#tree" x="751" y="439"/><use href="#tree" x="662" y="295"/><use href="#tree" x="681" y="304"/></g>
+          <path d="M286 263Q328 290 378 341Q404 307 410 236Q411 210 430 206Q494 210 537 286T631 350" fill="none" stroke="#527f7c" stroke-width="1.7" stroke-dasharray="4 7" opacity=".72"/>
+          <path d="M306 338Q384 420 476 363" fill="none" stroke="#fffef0" stroke-width="2" opacity=".8"/>
+          <g class="wave" stroke="#8ebdb2" stroke-width="1.5" fill="none"><path d="M370 177q6 4 12 0t12 0M407 194q6 4 12 0t12 0M80 416q6 4 12 0t12 0M315 455q6 4 12 0t12 0M671 177q6 4 12 0t12 0"/></g>
+          <path d="M356 206l26-24 51 3 28 20-16 20-63 2z" fill="#b9c9b8"/>
+          <path d="M362 201l22-21 49 2 22 17-17 17-62 2z" fill="#edecd7" stroke="#9ebba7" stroke-width="1.2"/>
+          <g transform="translate(389 203) scale(.34)"><use href="#box" color="#dc6846"/><use href="#box" x="0" y="27" color="#71968a"/><use href="#box" x="48" y="0" color="#dcaa5d"/></g>
+          <use href="#crane" transform="translate(377 221) scale(.32)"/>
+          <use href="#ship" transform="translate(390 348) rotate(-8)"/>
+          <use href="#ship" transform="translate(467 234) scale(.33) rotate(-8)" opacity=".8"/>
+          <g transform="translate(403 90)" stroke="#668a7e" fill="none" stroke-width="1.5"><path d="M0 4q6-8 12 0q6-8 12 0m20 15q5-7 10 0q5-7 10 0"/></g>
+          <text class="location-label" x="54" y="306">起運港 · ORIGIN</text>
+          <text class="location-label" x="629" y="481">目的港 · DESTINATION</text>
+          <text class="area-map-label" x="53" y="74">訂艙／出口服務</text>
+          <text class="area-map-label" x="199" y="167">出口櫃場</text>
+          <text class="area-map-label" x="249" y="184">出口碼頭</text>
+          <text class="area-map-label" x="371" y="169">中轉港</text>
+          <text class="area-map-label" x="588" y="271">進口代理／碼頭</text>
+          <text class="area-map-label" x="690" y="271">進口櫃場</text>
+          <text x="400" y="469" text-anchor="middle" fill="#87ada3" font-size="10" letter-spacing="5">EVERY BOX HAS A JOURNEY</text>
+          <g id="map-nodes"></g>
+        </svg>
+        <div class="stage-list" id="stage-list" aria-label="全部流程站點" hidden></div>
+        <div class="compass" aria-hidden="true">N<b>↑</b></div>
+        <div class="map-bottom"><div class="map-key"><span>目前站點</span><span>作業路徑</span></div><span>流程示意・非實際航線與地理比例</span></div>
+      </div>
+      <article class="detail" id="stage-detail" aria-labelledby="stage-title">
+        <div class="stage-kicker"><span id="stage-phase"></span><span id="stage-count"></span></div>
+        <h2 id="stage-title"></h2><p class="stage-english" id="stage-english"></p><p class="stage-location" id="stage-location"></p>
+        <div class="role" id="stage-roles" aria-label="參與角色"></div>
+        <h3 class="detail-label">此作業相關步驟</h3><ul class="checklist" id="stage-checks"></ul>
+        <div class="document"><strong>文件與資訊流</strong><span id="stage-documents"></span></div>
+        <p><a class="section-link" href="#service">查看服務流程完整清單 ↗</a></p>
+        <div class="detail-nav"><button id="previous" aria-label="上一個流程站點">← 上一站</button><span id="detail-number"></span><button class="next" id="next" aria-label="下一個流程站點">下一站 →</button></div>
+      </article>
+    </div>
+    <div class="timeline-wrap">
+      <div class="timeline-heading"><p>YOUR JOURNEY　<span id="journey-status" role="status" aria-live="polite" aria-atomic="true"></span></p><button class="tour" id="tour" aria-pressed="false">▷ 自動導覽</button></div>
+      <div class="timeline" id="timeline" role="group" aria-label="選擇流程站點"></div>
+    </div>
+  </section>
+  <section class="business" id="directory" aria-labelledby="directory-title">
+    <div class="business-intro"><div><div class="eyebrow">EXPLORE THE BUSINESS</div><h2 id="directory-title">業務流程全覽</h2></div>    <p>依文件的章節與項目整理。服務作業可在上方互動地圖及下方清單查看；此處亦呈現產品、銷售、財務、貨櫃與物流流程。</p></div>
+    <div class="directory">
+      <article class="domain" id="product">
+        <div class="domain-head"><span>01</span><h3>產品</h3><small>PRODUCT</small></div>
+        <p>航線規劃與開航準備：從市場與成本評估，到建置可銷售的運輸服務。</p>
+        <details><summary>規劃航線與聯營模式</summary><ul><li>確認靠港與航線網絡設計。</li><li>市場調查，進行運量估計與運價蒐集。</li><li>評估自有船營運、聯營 (Alliance)、艙位互換協議 (VSA)、買艙 (Slot Purchase) 或賣艙 (Slot Sale) 模式。</li><li>分析船舶營運、港口、燃油與碳排放合規成本。</li><li>編列預算，由收入與成本估算航線營收。</li></ul></details>
+        <details><summary>開航工作事項與基礎費率建置</summary><ul><li>簽訂代理行或設立分公司。</li><li>簽訂碼頭及配合櫃場合約，確認裝卸費率與合作條件，維護成本並建立系統地點代碼；櫃場細部費率由貨櫃管理 (EQC) 管理。</li><li>確認投入船隻（自有船或聯營夥伴船），建立船期及雙方艙位配額 (Allocation)。</li><li>維護 Side Port 運輸資訊與成本，以及內陸運輸路徑與成本。</li><li>設定允許／禁止的中轉港組合 (T/S Matrix)、最低轉運銜接時間 (MCT) 及標準運送天數 (Transit Time)，產生點到點運輸資訊。</li><li>定義標準運價與附加費：BAF、LSS、THC、DOC、PSS、GRI、EU ETS 等。</li><li>建立各國／港口的標準免費天數 (Free Days) 與階梯式 DEM/DET 費率基準。</li></ul></details>
+      </article>
+      <article class="domain" id="sales">
+        <div class="domain-head"><span>02</span><h3>銷售</h3><small>SALES</small></div>
+        <p>依航線產品訂定銷售計畫，開發客戶並完成報價與合約。</p>
+        <details><summary>訂定銷售計畫</summary><ul><li>確定航線裝量計畫 (BSA / BWA)。</li><li>確認貨載結構：一般乾櫃、冷凍櫃、危險品、超尺寸櫃。</li><li>確認目標客戶：直客 (BCO) 或貨代 (Forwarder)。</li></ul></details>
+        <details><summary>業務活動、數位通路與合約訂定</summary><ul><li>傳統業務開發：客戶拜訪、登打拜訪紀錄、參與標案 (Tender / RFQ)。</li><li>全通路詢報價：線下為特殊需求或大客戶議價；數位即時報價 (Instant Quote / Spot Platform) 可透過官網或 INTTRA、CargoSmart 等第三方平台，依剩餘艙位執行動態定價 (Dynamic Pricing) 並提供線上鎖價。</li><li>新客戶建檔與授信 (KYC & Credit Onboarding)：KYC 審查、建立 Customer Master、審批 Prepaid / Collect 付款條件及月結 Credit Limit。</li><li>合約管理：區分長約 (Service Contract / NAC) 與現貨價 (Spot / FAK)；結構化管理以 ETD 或 Gate-in 為基準日、All-in 或另計附加費、Special Free Time、Affiliates 名單及 MQC。</li><li>合約履約與貨量追蹤：追蹤實際裝船量及 MQC 達成率，檢核 Shortfall / Deadfreight 與 BSA / BWA 履約情形。</li></ul></details>
+      </article>
+      <article class="domain wide" id="service">
+        <div class="domain-head"><span>03</span><h3>提供服務</h3><small>SERVICE · EXPORT TO IMPORT</small></div>
+        <p>從訂艙控制到空櫃歸還，以下 21 項依附件列示；內陸運輸、轉運、文件及報關等作業可視實際需求並行或分支。</p>
+        <div class="service-grid">
+          <div>
+            <details><summary>Booking Control 設定</summary><ul><li>設定 BSA / BWA / 貨載 MC / POD 限量 / MQC 等訂艙控制條件。</li></ul></details>
+                <details><summary>接受客戶訂艙</summary><ul><li>設定可訂艙航次。</li><li>執行 Booking Control 檢查及例外核可。</li><li>訂艙合規、信用與特殊貨載審批：<ul><li>客戶信用額度檢查 (Credit Check)：檢核月結戶資格、信用額度是否超限及逾期未繳帳款 (Overdue AR)，必要時觸發 Credit Hold。</li><li>制裁與合規篩查 (Sanction Screening)：掃描 Shipper、Consignee、Notify Party 及貨品，檢查黑名單與禁運國。</li><li>特殊貨載審批 (DG / Reefer / OOG)：<ul><li>危險品 (DG)：審核 MSDS、UN No.、IMDG Class，並向船長及靠泊／中轉港申請 DG Approval。</li><li>冷凍櫃 (Reefer)：確認 Set Temp、Ventilation、濕度控制及航程監控需求。</li><li>超尺寸櫃 (OOG / Flat Rack / Open Top)：計算 Lost Slots。</li></ul></li></ul></li><li>訂艙確認：<ul><li>確認空櫃提領地點與期限，以及重櫃歸還地點與期限。</li><li>寄送 Booking Confirmation。</li><li>以 EDI 通知相關碼頭及櫃場。</li></ul></li></ul></details>
+            <details><summary>出口端內陸運輸安排</summary><ul><li>安排方式包括客戶自行安排（MH）、陽明安排（CH）、代理行安排（AH）。</li><li>向 Vendor 詢價，維護內陸運輸路徑及成本。</li><li>確認運輸路徑與成本，確認並寄發工單（Work Order）。</li></ul></details>
+            <details><summary>空櫃提領</summary><ul><li>視需要申請更換空櫃提領地點 (Pick Up)。</li><li>卡車司機使用訂艙號碼或提櫃號碼提領空櫃及封條。</li><li>碼頭／櫃場回報貨櫃動態 (Gate Out)。</li></ul></details>
+            <details><summary>重櫃歸還</summary><ul><li>司機將重櫃送至碼頭或櫃場，告知對應訂艙號碼。</li><li>碼頭或櫃場回報進場動態（Gate In），記錄櫃號、時間、封條號、訂艙號碼及重量等。</li><li>計算出口 DET / DEM；實際計費依適用免費期與規則。</li></ul></details>
+            <details><summary>出口端 Local Charge 計算</summary><ul><li>計算出口端 Local Charge，供後續收費使用。</li></ul></details>
+            <details><summary>VGM 資料接收</summary><ul><li>接收客戶於陽明官網登打的 VGM，或由碼頭／櫃場透過 VERMAS 提供的資料。</li></ul></details>
+            <details><summary>文件製作與合規複查</summary><ul><li>客戶透過 Email / EDI 等方式提供 SI。</li><li>在 SI 階段執行 Sanction Screening，確保實際提單關係人與品名符合法規。</li><li>文件人員製作文件並提供 Draft BL 供客戶確認。</li></ul></details>
+            <details><summary>放單作業（正本提單 / 電放 / Sea Waybill）</summary><ul><li>財務風控與款項結清：檢查信用額度，確認出口 DET / DEM、提單 Prepaid 金額及出口端 Local Charge 已繳；未達條件則觸發 Financial Hold。</li><li>依客戶需求放單：<ul><li>正本提單 (Original B/L)：印製並簽發正本提單。</li><li>電放 (Telex Release / Surrender B/L)：確認收款、收回全套正本提單，並發送電放通知給目的港代理行。</li><li>海運單 (Sea Waybill)：確認收款及信用額度無誤後，核發不可轉讓之海運單。</li></ul></li></ul></details>
+            <details><summary>訂艙確認與艙位調整</summary><ul><li>收貨過多時，安排 Roll 至下班船或接受客戶退訂；收貨過少時，催客戶還重櫃。</li><li>確認重櫃訂艙資料。</li><li>確認空櫃運輸量；重櫃裝不滿時，安排空櫃調度至缺櫃區。</li></ul></details>
+            <details><summary>出口報關與裝船前海關預申報</summary><ul><li>傳送出口報關提單資料給海關。</li><li>Advance Manifest Filing：依目的港／中轉港規定於裝船前 24 小時申報艙單（如美國 AMS / ISF、歐盟 ICS2、日本 AFR、中國 CCAM），確認海關放行回執；若收到 DNL (Do Not Load)，嚴禁裝船。</li></ul></details>
+          </div>
+          <div>
+            <details><summary>船舶配艙</summary><ul><li>配置貨櫃於船上的所在位置，符合危險品隔離規範、冷凍櫃電源插座配置及超尺寸櫃佔位限制。</li></ul></details>
+            <details><summary>貨櫃裝船</summary><ul><li>提供碼頭貨櫃預裝清單（Pre-loading List）。</li><li>碼頭回報裝船清單與貨櫃裝船動態。</li><li>計算並收取出口 DEM，實際費用依適用規則。</li></ul></details>
+            <details><summary>中轉安排</summary><ul><li>視需要提供轉運資料給海關。</li><li>整理並確認貨櫃轉運清單，安排轉運航次。</li><li>提供碼頭轉運計畫；碼頭回報執行結果及貨櫃動態。</li></ul></details>
+            <details><summary>發送到貨通知</summary><ul><li>查詢提單資訊，確認收貨人、取得聯絡資訊並維護至系統。</li><li>安排各提單貨櫃之空櫃歸還地點。</li><li>使用系統發送到貨通知（Arrival Notice）。</li></ul></details>
+            <details><summary>進口端內陸運輸安排</summary><ul><li>向 Vendor 詢價，維護內陸運輸路徑及成本。</li><li>確認運輸路徑與成本，確認並寄發工單（Work Order）。</li></ul></details>
+            <details><summary>進口報關</summary><ul><li>傳送進口艙單及提單資料給海關。</li></ul></details>
+            <details><summary>進口端 Local Charge 計算</summary><ul><li>計算進口端 Local Charge，供後續收費使用。</li></ul></details>
+            <details><summary>Cargo Release 作業（放貨與風控卡控）</summary><ul><li>款項結清與 Hold 解除：收取提單 Collect 金額及進口端 Local Charge，確認無 Financial / Customs / Carrier Hold。</li><li>提貨憑證核對：<ul><li>正本提單：核對並繳回背書完整的正本提單。</li><li>電放 / Sea Waybill：核對出口港電放通知 (Telex Release) 與收貨人身分文件。</li><li>無單放貨保函 (LOI)：特殊緊急情況須經高階主管審批，並收取正本保函後核准放貨。</li></ul></li><li>提供小提單 (DO)，並通知碼頭相關提櫃資訊。</li></ul></details>
+            <details><summary>重櫃提領</summary><ul><li>繳回 DO 或告知提櫃代碼。</li><li>計算並收取進口 DEM，實際費用依適用規則。</li><li>碼頭或櫃場回報貨櫃出場動態（Gate Out）。</li></ul></details>
+            <details><summary>空櫃歸還</summary><ul><li>視需要申請歸還其他櫃場 (Drop Off)。</li><li>計算並收取進口 DET。</li><li>碼頭／櫃場回報貨櫃動態 (Gate In)。</li></ul></details>
+          </div>
+        </div>
+      </article>
+      <article class="domain" id="finance">
+        <div class="domain-head"><span>04</span><h3>財務結算</h3><small>FINANCE</small></div>
+        <p>代收收入（LFC）、代墊成本（SGA）報送，以及傭金結算。</p>
+        <details><summary>代收收入報送</summary><ul><li>確認報收資料並傳送。</li><li>銀行轉帳。</li></ul></details>
+        <details><summary>代墊成本報送</summary><ul><li>取得 Vendor 提供的 Invoice。</li><li>以 W/O Matching 或動態確認，核對 Invoice 是否應支付。</li><li>支付 Vendor 相關成本項目。</li><li>確認並傳送代墊資料，申請代墊成本。</li><li>確認銀行帳。</li></ul></details>
+        <details><summary>傭金計算與支付</summary><ul><li>計算並支付傭金。</li></ul></details>
+      </article>
+      <article class="domain" id="equipment">
+        <div class="domain-head"><span>05</span><h3>貨櫃管理</h3><small>EQC</small></div>
+        <p>管理貨櫃的取得、流轉、調度、維修與成本。</p>
+        <details><summary>貨櫃租用 / 購買 / 製造</summary><ul><li>自製或購買：訂定資產使用年限、編碼後投入使用；使用中損壞則申報櫃損 (TL)，達使用年限則變賣 (CR)。</li><li>租櫃：區分長租、短租、單程租櫃；設定租用年限、編碼後投入使用。解租作業包括設定各地點每月可解租量、由系統判斷可解租地點、向 Leaser 申請解租編號，以及通知司機將櫃歸還指定櫃場。</li></ul></details>
+        <details><summary>櫃場 (Depot) 合約簽訂及費率設定</summary><ul><li>評估各港口腹地內陸櫃場 (Off-dock Depot) 的場地條件、作業能力及 EDI 連線能力並簽署合約。</li><li>維護空櫃儲櫃費 (Storage Fee / Free Pool)、吊裝費 (Lift-on / Lift-off, Lo/Lo)、洗櫃費 (Washing)、冷凍櫃 PTI / Plug-in 費。</li><li>約定櫃修工時 (Labor Rate)、材料費及免審核上限 (Auto-approval Limit)。</li><li>設定最大堆存容量、可接收櫃型（一般乾櫃、冷凍櫃、危險品櫃）及 EDI 動態回報格式（如 CODECO）。</li></ul></details>
+        <details><summary>動態維護</summary><ul><li>維護貨櫃動態與八大循環；附件未列出八大循環的個別定義，需依內部規範確認。</li></ul></details>
+        <details><summary>久滯櫃處理</summary><ul><li>重櫃久滯：通知客戶提走，例如發送第 2、3 次到貨通知。</li><li>轉運重櫃久滯：通知出口港停止收貨，並安排船隻或買艙解決。</li><li>空櫃久滯：考慮調往缺櫃區。</li></ul></details>
+        <details><summary>空櫃調度</summary><ul><li>設定各碼頭／櫃場安全存量。</li><li>使用進出口資訊分析各碼頭／櫃場未來四週的存量。</li><li>安排調度、派送工單並核對帳單。</li></ul></details>
+        <details><summary>空櫃儲櫃費核算及帳單審核</summary><ul><li>核算空櫃儲櫃費並審核帳單。</li></ul></details>
+        <details><summary>櫃修管理</summary><ul><li>辦理櫃修申請、櫃修審核與帳單審核。</li></ul></details>
+        <details><summary>空調費 / 空調指數設定（EQI）</summary><ul><li>設定空調費及空調指數；定義與計算方式依內部規範確認。</li></ul></details>
+      </article>
+      <article class="domain wide" id="logistics">
+        <div class="domain-head"><span>06</span><h3>Logistics 管理</h3><small>LOGISTICS</small></div>
+        <p>串接貨櫃運輸與數位化客戶服務。</p>
+        <div class="service-grid"><div><details><summary>貨櫃運輸面</summary><ul><li>提供重櫃運輸服務。</li><li>辦理空櫃調度相關作業。</li></ul></details></div><div><details><summary>服務面：數位化與客戶服務</summary><ul><li>E-Booking、E-SI。</li><li>Cargo Tracking Service。</li><li>客戶電子資料交換（EDI）。</li><li>VGM 資料維護介面。</li></ul></details></div></div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer><p>海運航行誌 / THE OCEAN FLOW　© 2026<br>依提供的「業務流程介紹」附件整理，供流程介紹與討論；非實際訂艙、貨櫃追蹤或財務系統。地圖為代表性示意，實際順序、費用、EDI 訊息及各縮寫的業務定義依內部規範、合約及當地法規確認。</p><p>DESIGNED TO MAKE SHIPPING CLEAR.</p></footer>
+<dialog id="glossary" aria-labelledby="glossary-title"><div class="dialog-head"><h2 id="glossary-title">航運小辭典</h2><button class="close" id="glossary-close" aria-label="關閉航運小辭典">×</button></div><dl>
+<dt>Booking / 訂艙</dt><dd>向船公司提出運送需求；提出申請不等於完成確認，仍需通過艙位、設備及貨物條件檢查。</dd>
+<dt>Allocation / 艙位分配</dt><dd>將航次運力依代理行、港口或客戶群分配。除了 TEU，也可能管控重量、冷凍插座與特殊艙位。</dd>
+<dt>BSA / BWA / 貨載 MC / POD 限量 / MQC</dt><dd>附件列為裝量計畫或 Booking Control 條件。各縮寫的完整定義、額度、計算方式及例外核准規則，須依公司內部規範確認。</dd>
+<dt>EDI / 電子資料交換</dt><dd>系統間依約定格式交換資料，例如 CODECO 常用於貨櫃進出場回報、COARRI 常用於裝卸船回報。實際訊息版本、用途與對象依介接約定。</dd>
+<dt>Depot / Terminal</dt><dd>Depot 通常指貨櫃場；Terminal 指碼頭作業站。空櫃提還與重櫃進出場地點應依指示確認，不一定是同一地點。</dd>
+<dt>SI / VGM</dt><dd>SI（Shipping Instruction）是製作運送文件的裝運指示；VGM（Verified Gross Mass）為依適用規範申報的貨櫃驗證總重，須遵守各自截止時間。</dd>
+<dt>B/L / D/O</dt><dd>B/L 為提單；D/O 為提貨單或放貨指示。貨物放行須符合提單處理方式、費用及海關等條件，不能僅憑到港通知提貨。</dd>
+<dt>Demurrage / Detention</dt><dd>常見為場內超期使用及場外超期用櫃相關費用；名稱、免費期與計費範圍依船公司、合約及地區規則而異。</dd>
+<dt>MH / CH / AH</dt><dd>附件區分客戶自行安排、陽明安排、代理行安排的出口端內陸運輸方式，實際責任與費用依約定確認。</dd>
+<dt>LFC / SGA / W/O Matching</dt><dd>附件以 LFC 表示代收收入、SGA 表示代墊成本，W/O Matching 是以工單核對 Vendor 帳單的方式；細節依內部規範。</dd>
+<dt>Alliance / VSA / Slot Charter</dt><dd>航商間可能以聯營、艙位互換、買艙或賣艙等方式合作。實際船舶、航線、配額及責任依合作協議。</dd>
+<dt>Tariff / BAF / LSS / THC / GRI</dt><dd>費率與附加費名稱及適用方式依航線、合約、地區與公告條款而定；EU ETS 相關費用亦依適用規定與公司費率維護。</dd>
+<dt>KYC / Credit Hold / Financial Hold</dt><dd>KYC 為客戶審查；信用或財務管制可依授信、逾期款項及收款條件暫停訂艙或放單，解除權限依公司規範。</dd>
+<dt>DG / Reefer / OOG</dt><dd>危險品、冷凍櫃及超尺寸貨需依貨物特性、船舶能力、港口規定及適用審批條件確認是否承運。</dd>
+<dt>AMS / ISF / ICS2 / AFR / CCAM / DNL</dt><dd>不同目的地可能要求裝船前艙單或安全申報；申報時限與放行要求依適用法規確認。DNL (Do Not Load) 表示不得裝船。</dd>
+<dt>Original B/L / Telex Release / Sea Waybill / LOI</dt><dd>提貨憑證及放貨方式各有授權、正本交回、收款或保函條件；須依提單型態與公司核准流程辦理。</dd>
+<dt>Depot / Free Pool / PTI / Plug-in</dt><dd>櫃場合約可涵蓋堆存免費期、吊裝、洗櫃、冷凍櫃檢測及插電等費率，也可約定櫃修工料及自動核准上限。</dd>
+</dl><p class="dialog-note">這份網站呈現概念性流程，不取代作業手冊、承運契約或法規。轉運、併櫃及特殊貨物可能需要額外流程。</p></dialog>
+<script>
+"use strict";
+const serviceItems=[...document.querySelectorAll("#service .service-grid details")];
+const mapPoints=[
+  {x:78,y:122,location:"起運港・訂艙控制"},
+  {x:121,y:151,location:"起運港・Booking 受理"},
+  {x:116,y:246,location:"出口內陸運輸・Vendor／客戶"},
+  {x:185,y:215,location:"起運港櫃場・空櫃提領"},
+  {x:281,y:252,location:"起運港碼頭・重櫃進場"},
+  {x:75,y:175,location:"起運港代理・Local Charge"},
+  {x:253,y:278,location:"起運港碼頭・VGM"},
+  {x:76,y:94,location:"出口文件中心・SI／合規"},
+  {x:137,y:120,location:"起運港代理・放單／收款"},
+  {x:218,y:237,location:"出口櫃場・艙位／空櫃調度"},
+  {x:294,y:143,location:"出口港海關・裝船前申報"},
+  {x:390,y:343,location:"船上・配艙"},
+  {x:321,y:297,location:"起運港碼頭・裝船"},
+  {x:417,y:198,location:"中轉港・轉運碼頭"},
+  {x:648,y:306,location:"目的港代理・到貨通知"},
+  {x:642,y:437,location:"進口內陸運輸・Vendor"},
+  {x:692,y:329,location:"目的港海關・進口報關"},
+  {x:730,y:365,location:"目的港代理・Local Charge"},
+  {x:623,y:370,location:"目的港代理・Cargo Release"},
+  {x:615,y:414,location:"目的港碼頭・重櫃提領"},
+  {x:721,y:301,location:"目的港櫃場・空櫃歸還"}
+];
+const stages=serviceItems.map((item,index)=>{
+  const name=item.querySelector("summary").textContent.trim();
+  const section=index<2?"訂艙與審批":index<14?"出口、海運與中轉":"目的港與進口";
+  const roles=index<2?["訂艙","航線管理","客戶"]:index<14?["客戶／代理行","碼頭／櫃場","船方"]:["目的港代理","收貨人","碼頭／櫃場"];
+  const point=mapPoints[index];
+  return {name,short:name,en:"SERVICE OPERATION",phase:`03 / ${section}`,roles,steps:item.querySelector("ul").cloneNode(true),x:point.x,y:point.y,location:point.location};
+});
+let current=0,tourTimer=null;
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,"0");
+const ns="http://www.w3.org/2000/svg";
+const nodeButtons=[],timelineButtons=[],listButtons=[];
+stages.forEach((stage,index)=>{
+  const node=document.createElementNS(ns,"g");
+  node.setAttribute("class","map-node");
+  node.setAttribute("transform",`translate(${stage.x} ${stage.y})`);
+  node.setAttribute("role","button");node.setAttribute("tabindex","0");
+  node.setAttribute("aria-label",`地圖站點 ${index+1}：${stage.name}`);
+  const circle=document.createElementNS(ns,"circle");circle.setAttribute("class","pin");circle.setAttribute("r","12");
+  const text=document.createElementNS(ns,"text");text.setAttribute("text-anchor","middle");text.setAttribute("dy",".35em");text.textContent=String(index+1);
+  node.append(circle,text);
+  node.addEventListener("click",()=>selectStage(index));
+  node.addEventListener("keydown",event=>{if(event.key==="Enter"||event.key===" "){event.preventDefault();selectStage(index)}});
+  $("map-nodes").append(node);nodeButtons.push(node);
+  const button=document.createElement("button");button.className="step-button";button.setAttribute("aria-controls","stage-detail");
+  const num=document.createElement("span");num.className="num";num.textContent=pad(index+1);
+  const name=document.createElement("span");name.className="name";name.textContent=stage.short;
+  button.append(num,name);button.addEventListener("click",()=>selectStage(index));$("timeline").append(button);timelineButtons.push(button);
+  const listButton=document.createElement("button");const listNum=document.createElement("b");listNum.textContent=pad(index+1);listButton.append(listNum,document.createTextNode(stage.name));listButton.setAttribute("aria-controls","stage-detail");listButton.addEventListener("click",()=>selectStage(index));$("stage-list").append(listButton);listButtons.push(listButton);
+});
+function selectStage(index,automatic=false){
+  if(index<0||index>=stages.length)return;
+  if(!automatic)stopTour();
+  current=index;
+  const stage=stages[index];
+  $("stage-title").textContent=stage.name;$("stage-english").textContent=stage.en;$("stage-phase").textContent=stage.phase;
+  $("stage-location").textContent=`作業位置 · ${stage.location}`;
+  $("stage-count").textContent=`STATION ${pad(index+1)}`;
+  $("stage-roles").replaceChildren(...stage.roles.map(role=>{const el=document.createElement("span");el.textContent=role;return el}));
+  $("stage-checks").replaceChildren(...[...stage.steps.children].map(step=>step.cloneNode(true)));
+  $("stage-documents").textContent=`${stage.name}；展開下方「提供服務」清單可查看完整內容。`;
+  $("detail-number").textContent=`${pad(index+1)} / ${stages.length}`;
+  $("previous").disabled=index===0;$("next").disabled=index===stages.length-1;
+  $("journey-status").textContent=`${pad(index+1)} / ${stages.length} · ${stage.short}`;
+  [nodeButtons,timelineButtons,listButtons].forEach(buttons=>buttons.forEach((button,i)=>button.setAttribute("aria-pressed",String(i===index))));
+  if(automatic)timelineButtons[index].scrollIntoView({block:"nearest",inline:"nearest",behavior:"auto"});
+  window.narrate?.(index);
+}
+function stopTour(){
+  if(tourTimer!==null){clearInterval(tourTimer);tourTimer=null}
+  $("tour").textContent="▷ 自動導覽";$("tour").setAttribute("aria-pressed","false");
+}
+$("previous").addEventListener("click",()=>selectStage(current-1));
+$("next").addEventListener("click",()=>selectStage(current+1));
+$("tour").addEventListener("click",()=>{
+  if(tourTimer!==null){stopTour();return}
+  if(current===stages.length-1)selectStage(0);
+  $("tour").textContent="Ⅱ 暫停導覽";$("tour").setAttribute("aria-pressed","true");
+  tourTimer=setInterval(()=>{selectStage(current+1,true);if(current===stages.length-1)stopTour()},10000);
+});
+function setView(map){
+  $("journey-map").toggleAttribute("hidden",!map);$("stage-list").hidden=map;
+  $("map-view").setAttribute("aria-pressed",String(map));$("list-view").setAttribute("aria-pressed",String(!map));
+}
+$("map-view").addEventListener("click",()=>setView(true));$("list-view").addEventListener("click",()=>setView(false));
+$("glossary-open").addEventListener("click",()=>{stopTour();$("glossary").showModal()});
+$("glossary-close").addEventListener("click",()=>$("glossary").close());
+$("glossary").addEventListener("click",event=>{if(event.target===$("glossary")){const rect=$("glossary").getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)$("glossary").close()}});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stopTour()});
+selectStage(0);
+</script>
+<script>
+"use strict";
+(()=>{
+const toggle=document.getElementById("audio-toggle");
+const synth=window.speechSynthesis;
+const canSpeak=!!synth&&"SpeechSynthesisUtterance" in window;
+const AudioCtx=window.AudioContext||window.webkitAudioContext;
+const INTRO="歡迎來到海運航行誌。這裡從產品、銷售、提供服務、財務結算、貨櫃管理到 Logistics，帶您認識海運業務如何運轉。點選站點，或按自動導覽，即可聆聽每一段旅程。";
+const CHORDS=[[57,60,64,67],[53,57,60,64],[48,52,55,59],[55,59,62,67]];
+const hz=n=>440*Math.pow(2,(n-69)/12);
+let on=false,ctx=null,master=null,barTimer=null,bar=0,zhVoice=null,sources=[];
+
+function pickVoice(){
+  const voices=canSpeak?synth.getVoices():[];
+  zhVoice=voices.find(v=>/^zh[-_](TW|Hant)/i.test(v.lang))||voices.find(v=>/^zh/i.test(v.lang))||null;
+}
+if(canSpeak){pickVoice();synth.onvoiceschanged=pickVoice}
+
+function speak(text,queue=false){
+  if(!canSpeak)return;
+  if(!queue)synth.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang="zh-TW";u.rate=0.95;
+  if(zhVoice)u.voice=zhVoice;
+  synth.speak(u);
+}
+
+function stageText(i){
+  const s=stages[i];
+  const steps=[...s.steps.children].map(li=>(li.firstChild?.textContent||"").trim().replace(/[：:。.]$/,"")).filter(Boolean).join("；");
+  return `第${i+1}站，${s.name}。作業位置在${s.location}。${steps}。`;
+}
+window.narrate=index=>{if(on)speak(stageText(index))};
+
+function playBar(){
+  const t=ctx.currentTime+0.1,len=8,chord=CHORDS[bar++%CHORDS.length];
+  const pad=ctx.createGain();
+  pad.gain.setValueAtTime(0,t);
+  pad.gain.linearRampToValueAtTime(0.05,t+2);
+  pad.gain.setValueAtTime(0.05,t+len-2);
+  pad.gain.linearRampToValueAtTime(0,t+len);
+  pad.connect(master);
+  chord.forEach(n=>{
+    const o=ctx.createOscillator();
+    o.type="sine";o.frequency.value=hz(n);
+    o.connect(pad);o.start(t);o.stop(t+len+0.1);
+    sources.push(o);
+  });
+  for(let k=0;k<16;k++){
+    const st=t+k*0.5,n=chord[k%4]+(k%8<4?12:0);
+    const o=ctx.createOscillator(),g=ctx.createGain();
+    o.type="triangle";o.frequency.value=hz(n);
+    g.gain.setValueAtTime(0,st);
+    g.gain.linearRampToValueAtTime(0.04,st+0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001,st+0.45);
+    o.connect(g).connect(master);
+    o.start(st);o.stop(st+0.5);
+  }
+}
+
+function startWaves(){
+  const buf=ctx.createBuffer(1,ctx.sampleRate*4,ctx.sampleRate);
+  const d=buf.getChannelData(0);
+  for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
+  const src=ctx.createBufferSource();
+  src.buffer=buf;src.loop=true;
+  const bp=ctx.createBiquadFilter();
+  bp.type="bandpass";bp.frequency.value=500;bp.Q.value=0.6;
+  const waveGain=ctx.createGain();waveGain.gain.value=0.06;
+  const lfo=ctx.createOscillator(),depth=ctx.createGain();
+  lfo.frequency.value=0.08;depth.gain.value=0.04;
+  lfo.connect(depth).connect(waveGain.gain);
+  src.connect(bp).connect(waveGain).connect(master);
+  src.start();lfo.start();
+  sources.push(src,lfo);
+}
+
+function startMusic(){
+  if(!AudioCtx)return;
+  if(!ctx)ctx=new AudioCtx();
+  ctx.resume();
+  master=ctx.createGain();
+  master.gain.setValueAtTime(0,ctx.currentTime);
+  master.gain.linearRampToValueAtTime(0.9,ctx.currentTime+3);
+  master.connect(ctx.destination);
+  startWaves();playBar();
+  barTimer=setInterval(playBar,8000);
+}
+
+function stopMusic(){
+  clearInterval(barTimer);barTimer=null;
+  if(!master)return;
+  const m=master,old=sources;
+  sources=[];
+  m.gain.setTargetAtTime(0,ctx.currentTime,0.6);
+  setTimeout(()=>{
+    m.disconnect();
+    old.forEach(s=>{try{s.stop()}catch(e){}});
+  },3000);
+}
+
+toggle.addEventListener("click",()=>{
+  on=!on;
+  toggle.setAttribute("aria-pressed",String(on));
+  toggle.textContent=on?"🔊 語音・音樂 ON":"🔈 語音・音樂 OFF";
+  if(on){
+    startMusic();
+    speak(INTRO);
+    speak(stageText(current),true);
+  }else{
+    stopMusic();
+    if(canSpeak)synth.cancel();
+  }
+});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&canSpeak)synth.cancel()});
+})();
+</script>
+</body>
+</html>
